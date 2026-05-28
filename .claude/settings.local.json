@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(winget install *)",
+      "Bash(/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps/winget.exe install *)",
+      "Bash(powershell.exe *)",
+      "Bash(curl *)",
+      "Bash(git credential-manager *)",
+      "Bash(unzip -o /tmp/gh.zip -d /tmp/gh)",
+      "Read(//tmp/**)",
+      "Bash(/tmp/gh/bin/gh.exe auth *)",
+      "Bash(pip list *)",
+      "Bash(python -m pip list)",
+      "Bash(python3 -m pip list)",
+      "Bash(python -m pip install python-docx)",
+      "Bash(python3 -m pip install python-docx)",
+      "Bash(where python *)",
+      "Bash(ls /c/Python*/python.exe)",
+      "Read(//c/Users/**)",
+      "Bash(cmd.exe /c \"where python\")",
+      "Bash(/c/Users/Administrator/AppData/Local/Programs/Python/Python311/python.exe --version)",
+      "Bash(/c/Users/Administrator/AppData/Local/Programs/Python/Python310/python.exe --version)",
+      "Bash(/c/Python311/python.exe --version)",
+      "Read(//c/ProgramData/**)",
+      "Bash(npm --version)",
+      "Bash(C:\\\\Users\\\\Administrator\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\python\\\\python.exe *)",
+      "WebSearch",
+      "Bash(gh repo *)",
+      "Bash(where gh *)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
